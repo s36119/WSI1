@@ -2,4 +2,4 @@ Name: {Michal Matuszewski}
 University: PJATK
 hello from staging area
 Student ID: 36119
-Hello from the branch
+Hello from my branch
