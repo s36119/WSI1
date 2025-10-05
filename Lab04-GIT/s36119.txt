@@ -1,2 +1,4 @@
 Name: {Michal Matuszewski}
 University: PJATK
+hello from staging area
+Student ID: 36119
